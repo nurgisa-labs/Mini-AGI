@@ -4,7 +4,7 @@
 
 Canonical site: https://nurgisa-labs.github.io/Mini-AGI
 Languages: Kazakh, Russian, and English
-Last updated: 2026-11-25
+Last updated: 2026-12-09
 
 ## What we do
 
@@ -32,7 +32,7 @@ Last updated: 2026-11-25
 - `/Mini-AGI/blog/` — Russian Open AGI notes index with an English interactive learning artifact.
 - `/Mini-AGI/blog/how-a-neural-network-learns/` — original interactive 3D explainer of pixel input, forward propagation, loss and gradients, parameter updates, and a stronger correct-class response.
 - `/Mini-AGI/blog/kuda-ukhodyat-resheniya-posle-vstrech/` — practical article on keeping meeting decisions in the working loop.
-- `/Mini-AGI/blog/s-chego-nachat-pilot-mini-agi/` — practical article on selecting the first Open AGI work stream for a seven-day pilot.
+- [С чего начать Open AGI: как выбрать первый рабочий поток для пилота за 7 дней](/Mini-AGI/blog/s-chego-nachat-pilot-mini-agi/index.md): Markdown copy of the practical article on selecting the first Open AGI work stream for a seven-day pilot. HTML page: `/Mini-AGI/blog/s-chego-nachat-pilot-mini-agi/`.
 
 ## Principle
 
